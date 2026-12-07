@@ -1,0 +1,12 @@
+@"
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.env.*
+.vscode/
+.pytest_cache/
+"@ | Out-File -FilePath ".gitignore" -Encoding ascii
